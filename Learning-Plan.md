@@ -15,4 +15,4 @@
 - making attempts to solve practical problems.
 - read at least 1 papers each week to further dive into interesting topics.
 
-### Now this plan still appears not so practical due to my few comprehension of this discipline, it will be polished and perfected along my learning.
+### Now this plan still appears not so practical due to my few comprehension of this discipline, it will be polished and perfected along with my learning.
